@@ -4,7 +4,7 @@ class Solution {
         long smax= Long.MIN_VALUE;
 
         for(int i =0;i<nums.length;i++){
-            int n= Math.abs(nums[i]);
+            long n= Math.abs(nums[i]);
             if(n>max){
                 smax=max;
                 max=n;
