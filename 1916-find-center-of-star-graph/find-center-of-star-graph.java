@@ -1,19 +1,11 @@
 class Solution {
     public int findCenter(int[][] edges) {
-        int n = edges.length;
-        HashMap<Integer,Integer> map = new HashMap<>();
-        for(int i =0;i<edges.length;i++){
-            for(int j = 0;j<edges[i].length;j++){
-                int node = edges[i][j];
-                map.put(node,map.getOrDefault(node,0)+1);
-            }
-        }
-        for(int k: map.keySet()){
-            if(map.get(k) == n){
-                return k;
-            }
-        }
-        return -1;
+        int[] first=edges[0];
+        int[] second = edges[1];
 
+        if(first[0]==second[0] || first[0]==second[1]){
+            return first[0];
+        }
+        return first[1];
     }
 }
